@@ -1,0 +1,20 @@
+# Core Django
+Django==5.2.6
+
+# Database (PostgreSQL para Railway)
+psycopg2-binary==2.9.9
+
+# PDF Generation
+xhtml2pdf==0.2.17
+reportlab==4.4.5
+Pillow==10.4.0
+
+# Excel
+openpyxl==3.1.5
+
+# Colombian Holidays
+holidays==0.60
+
+# Web Server
+gunicorn==21.2.0
+whitenoise==6.11.0
